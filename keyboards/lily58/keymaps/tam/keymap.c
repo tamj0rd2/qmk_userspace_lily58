@@ -32,7 +32,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
   // ├───────────────────────────────────────────────────────────────────────┤ ├──────────────────────────────────────────────────────────────────────────┤
        XXXXXXX,        PT_Z,         UK_X,         UK_C,         UK_V,  UK_B, XXXXXXX, XXXXXXX,   UK_N,        UK_M,         UK_COMM,      UK_DOT,       PT_SLSH,  XXXXXXX,
   // ╰───────────────────────────────────────────────────────────────────────┤ ├──────────────────────────────────────────────────────────────────────────╯
-                                        XXXXXXX, HYPER, THUMB_BSPC, THUMB_ENT    THUMB_SPC, HYPER, XXXXXXX, XXXXXXX
+                                        XXXXXXX, HYPER, THUMB_BSPC, THUMB_ENT,    THUMB_SPC, HYPER, XXXXXXX, XXXXXXX
   //          ╰──────────────────────────────────────────────────────────────╯ ╰────────────────────────────────╯
   ),
 
